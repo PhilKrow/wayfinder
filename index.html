@@ -1902,9 +1902,9 @@ function rdRenderStep() {
       '<div class="rd-q-text">What is your starting point?</div>' +
       '<div class="rd-q-sub">Where are you in your thinking about this topic?</div>' +
       '<div class="rd-options">' +
-      rdOpt('q2','explore','An experience, phenomenon, or meaning I want to explore','I don't have a fixed hypothesis — I want to discover') +
+      rdOpt('q2','explore','An experience, phenomenon, or meaning I want to explore','No fixed hypothesis yet — I want to discover') +
       rdOpt('q2','test','A hypothesis or relationship I want to test','I have a specific idea I want to confirm or refute') +
-      rdOpt('q2','intuition','Just an intuition — I'm not sure yet','I have a feeling about something but need guidance') +
+      rdOpt('q2','intuition','Just an intuition — not sure yet','I have a feeling about something but need guidance') +
       '</div>' + rdNav(48, true) + '</div>';
     if (rdState.q2) document.getElementById('rdopt-q2-' + rdState.q2)?.classList.add('selected');
 
@@ -1964,7 +1964,7 @@ function rdRenderStep() {
         '<div class="rd-options">' +
         rdOpt('pathA1','phenomenology','How people describe or experience something','Their inner world, feelings, and lived experience') +
         rdOpt('pathA1','ethnography','What people do and how they interact in a context','Behaviour, rituals, and social dynamics in a setting') +
-        rdOpt('pathA1','narrative','People's stories and life narratives','Biographical accounts and personal histories') +
+        rdOpt('pathA1','narrative','Stories and life narratives','Biographical accounts and personal histories') +
         rdOpt('pathA1','thematic','Themes and patterns in text or discourse','Interviews, documents, social media, focus groups') +
         rdOpt('pathA1','grounded','How a phenomenon is socially constructed','Building theory from the ground up') +
         rdOpt('pathA1','artsbased','Creative or visual expression as data','Photography, art, poetry, performance') +
